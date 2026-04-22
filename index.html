@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FWD Champions Day 2026 攝影團隊分工表</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:#1a1a1a;background:#f0efe9}
+.page{max-width:1060px;margin:0 auto;padding:16px}
+.header{background:#111827;color:#fff;border-radius:10px;padding:18px 24px;margin-bottom:14px}
+.header h1{font-size:18px;font-weight:600;margin-bottom:3px}
+.header .sub{font-size:12px;color:#9ca3af}
+.header .meta{display:flex;flex-wrap:wrap;gap:20px;margin-top:10px}
+.header .meta span{font-size:12px;color:#d1d5db}
+.header .meta b{color:#fff}
+.nav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.nav button{padding:6px 13px;border-radius:20px;border:1.5px solid #d1d5db;background:#fff;cursor:pointer;font-size:12px;font-weight:500;color:#444;white-space:nowrap;transition:all .15s}
+.nav button:hover{border-color:#888;background:#f5f5f5}
+.nav button.active{color:#fff;border-color:transparent}
+.c1.active{background:#0f766e}.c2.active{background:#1d4ed8}.c3.active{background:#b45309}
+.c4.active{background:#6d28d9}.c5.active{background:#b91c1c}.c6.active{background:#be185d}
+.c7.active{background:#15803d}.c8.active{background:#c2410c}.c9.active{background:#374151}
+.panel{display:none}.panel.active{display:block}
+.card{background:#fff;border-radius:10px;border:1px solid #e5e7eb;overflow:hidden;margin-bottom:14px}
+.card-head{padding:13px 18px 11px;border-bottom:1px solid #f3f4f6}
+.card-head h2{font-size:15px;font-weight:600;margin-bottom:2px}
+.card-head .role{font-size:12px;color:#6b7280;line-height:1.4}
+.note{display:flex;gap:8px;padding:9px 13px;border-radius:7px;margin:10px 18px;font-size:12px;line-height:1.5}
+.note-warn{background:#fffbeb;border:1px solid #fcd34d;color:#78350f}
+.note-info{background:#eff6ff;border:1px solid #93c5fd;color:#1e3a5f}
+.note-red{background:#fef2f2;border:1px solid #fca5a5;color:#7f1d1d}
+.note-green{background:#f0fdf4;border:1px solid #86efac;color:#14532d}
+.note-purple{background:#f5f3ff;border:1px solid #c4b5fd;color:#3b0764}
+.note b{font-weight:600}
+.slabel{font-size:10px;font-weight:700;color:#9ca3af;text-transform:uppercase;letter-spacing:.7px;padding:6px 18px 4px;background:#f9fafb;border-bottom:1px solid #f3f4f6;border-top:1px solid #f3f4f6;margin-top:4px}
+table{width:100%;border-collapse:collapse}
+th{background:#f9fafb;padding:7px 14px;text-align:left;font-size:10px;font-weight:700;color:#6b7280;text-transform:uppercase;letter-spacing:.5px;border-bottom:1px solid #e5e7eb}
+td{padding:8px 14px;border-bottom:1px solid #f3f4f6;vertical-align:top;line-height:1.45;font-size:12.5px}
+tr:last-child td{border-bottom:none}
+tr:hover td{background:#fafafa}
+.tc{white-space:nowrap;font-weight:500;font-size:12px;color:#374151;min-width:110px}
+.lc{font-size:12px;color:#6b7280;min-width:140px}
+.tag{display:inline-block;padding:1px 7px;border-radius:9px;font-size:11px;margin-right:3px;font-weight:500}
+.t-vip{background:#fff7ed;color:#9a3412;border:1px solid #fed7aa}
+.t-art{background:#f0f0ff;color:#4338ca;border:1px solid #c7d2fe}
+.t-race{background:#f0fdf4;color:#166534;border:1px solid #bbf7d0}
+.t-med{background:#fdf4ff;color:#86198f;border:1px solid #f0abfc}
+.t-perf{background:#fefce8;color:#854d0e;border:1px solid #fde68a}
+.t-card{background:#ecfeff;color:#155e75;border:1px solid #a5f3fc}
+.t-end{background:#fef2f2;color:#991b1b;border:1px solid #fecaca}
+.s2{color:#b91c1c;font-weight:700}
+.s1{color:#1d4ed8;font-weight:600}
+.ov-table td{font-size:12px;padding:7px 12px}
+.eq-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;padding:16px}
+.eq-card{background:#f9fafb;border:1px solid #e5e7eb;border-radius:8px;overflow:hidden}
+.eq-head{padding:10px 13px 8px;background:#f3f4f6;border-bottom:1px solid #e5e7eb}
+.eq-head h3{font-size:13px;font-weight:600}
+.eq-head .camid{font-size:11px;color:#6b7280;margin-top:1px}
+.eq-body{padding:8px 13px}
+.eq-row{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid #f3f4f6;font-size:12px}
+.eq-row:last-child{border-bottom:none}
+.eq-label{color:#6b7280}.eq-val{font-weight:500;color:#111827;text-align:right}
+.eq-note{font-size:11px;color:#b45309;background:#fffbeb;padding:5px 10px;border-top:1px solid #fde68a;line-height:1.4}
+.spec-table td{font-size:13px;padding:9px 16px}
+.spec-table .sk{color:#6b7280;font-size:12px;width:140px}
+.spec-table .sv{font-weight:500;font-family:monospace;font-size:13px}
+.camid-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(90px,1fr));gap:8px;padding:14px 18px}
+.camid-item{background:#f3f4f6;border-radius:7px;padding:8px 10px;text-align:center}
+.camid-letter{font-size:22px;font-weight:700;color:#111827;line-height:1}
+.camid-name{font-size:11px;color:#6b7280;margin-top:3px}
+.section-card{background:#fff;border-radius:10px;border:1px solid #e5e7eb;overflow:hidden;margin-bottom:14px}
+.section-head{padding:12px 18px;border-bottom:1px solid #f3f4f6;font-size:14px;font-weight:600;color:#111827}
+.dress-box{margin:0 18px 14px;background:#f0fdf4;border:1px solid #86efac;border-radius:8px;padding:12px 16px;font-size:13px;line-height:1.8;color:#14532d}
+.dress-box .no{color:#991b1b;background:#fef2f2;border:1px solid #fecaca;border-radius:5px;padding:1px 8px;font-size:12px}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="header">
+  <h1>📷 FWD Champions Day 2026 攝影團隊分工表</h1>
+  <div class="sub">Photography Team Work Assignment</div>
+  <div class="meta">
+    <span><b>日期</b> 2026年4月26日（日）</span>
+    <span><b>場地</b> 沙田馬場</span>
+    <span><b>人數</b> 11人</span>
+  </div>
+</div>
+<div class="nav">
+  <button class="c1 active" onclick="show('pr',this)">🏇 阿寶 ＆ 阿德</button>
+  <button class="c2" onclick="show('jcb',this)">📸 Barry ＆ 細佬</button>
+  <button class="c3" onclick="show('cc',this)">🎭 恆仔 ＆ Nic</button>
+  <button class="c4" onclick="show('hwasa',this)">🎤 阿健 · Hwasa</button>
+  <button class="c5" onclick="show('pakho',this)">🎤 JJ · Pakho</button>
+  <button class="c6" onclick="show('mandy',this)">🎤 Jarvis · Mandy</button>
+  <button class="c7" onclick="show('stephy',this)">🎤 阿仁 · Stephy</button>
+  <button class="c8" onclick="show('alfred',this)">🎤 謝菲 · Alfred</button>
+  <button class="c9" onclick="show('eq',this)">🎒 器材 ＆ 規格</button>
+  <button style="border-color:#f97316;font-weight:600" onclick="show('overlap',this)">⚠️ 重叠提示</button>
+</div>
+
+<!-- PR -->
+<div id="panel-pr" class="panel active">
+<div class="card">
+  <div class="card-head"><h2>🏇 阿寶 ＆ 阿德</h2><div class="role">Parade Ring 所有表演（阿寶 Landscape · 阿德 Portrait）｜ Race 5 / 6 / 7 ｜ 賽道 Turf 頒獎典禮</div></div>
+  <div class="note note-warn">⚠️ 兩人全程同步行動。Race 5 前需由 Parade Ring 移動至 Turf，注意移動時間。</div>
+  <div class="slabel">開幕表演</div>
+  <table><thead><tr><th>時間</th><th>活動</th><th>地點</th></tr></thead><tbody>
+    <tr><td class="tc">11:30 – 11:45</td><td>🎤 Pakho Chau 開幕表演（3首歌）</td><td class="lc">Parade Ring</td></tr>
+    <tr><td class="tc">11:45 – 12:00</td><td><span class="s2">⭐⭐</span> 🎤 <b>Hwasa 開幕表演（3首歌）</b></td><td class="lc">Parade Ring</td></tr>
+    <tr><td class="tc">12:00 – 14:20</td><td style="color:#9ca3af;font-style:italic">待命 / 備援其他區域</td><td class="lc">—</td></tr>
+  </tbody></table>
+  <div class="slabel">下午賽事 ＆ 頒獎</div>
+  <table><thead><tr><th>時間</th><th>活動</th><th>地點</th></tr></thead><tbody>
+    <tr><td class="tc">14:25</td><td><span class="s1">⭐</span> <span class="tag t-vip">頒獎</span> <b>主席短途獎「最佳儀容馬」頒獎</b></td><td class="lc">Parade Ring</td></tr>
+    <tr><td class="tc">14:27 – 14:35</td><td>賽馬離圈 → 就位賽道</td><td class="lc">PR → Turf</td></tr>
+    <tr><td class="tc">14:35</td><td><span class="tag t-race">賽事</span> <b>Race 5：The Chairman's Sprint Prize</b></td><td class="lc">Turf</td></tr>
+    <tr><td class="tc">15:00 – 15:10</td><td><span class="s2">⭐⭐</span> <span class="tag t-vip">頒獎</span> <b>主席短途獎 賽道頒獎</b>（Trophy + Group Photo + National Anthem）</td><td class="lc">Turf 頒獎台</td></tr>
+    <tr><td class="tc">15:10 – 15:35</td><td><span class="tag t-race">賽事</span> <b>Race 6：FWD 1828 Handicap</b></td><td class="lc">Turf</td></tr>
+    <tr><td class="tc">15:35</td><td><span class="s1">⭐</span> <span class="tag t-vip">頒獎</span> <span class="tag t-art">藝人</span> <b>FWD Champions Mile「最佳儀容馬」</b>（Stephy ＆ Mandy，阿仁 / Jarvis 同場）</td><td class="lc">Parade Ring</td></tr>
+    <tr><td class="tc">15:37 – 15:45</td><td>賽馬離圈 → 就位賽道</td><td class="lc">PR → Turf</td></tr>
+    <tr><td class="tc">15:45</td><td><span class="tag t-race">賽事</span> <b>Race 7：FWD Champions Mile</b></td><td class="lc">Turf</td></tr>
+    <tr><td class="tc">15:52 – 16:00</td><td><span class="s2">⭐⭐</span> <span class="tag t-vip">頒獎</span> <span class="tag t-art">藝人</span> <b>FWD Champions Mile 賽道頒獎</b>（Hwasa ＆ Pakho + VIPs + Group Photo）</td><td class="lc">Turf 頒獎台</td></tr>
+    <tr><td class="tc">16:00 – 16:45</td><td style="color:#9ca3af;font-style:italic">待命</td><td class="lc">—</td></tr>
+    <tr><td class="tc">16:45</td><td><span class="s1">⭐</span> <span class="tag t-vip">頒獎</span> <span class="tag t-art">藝人</span> <b>FWD QEII Cup「最佳儀容馬」</b>（Stephy ＆ Alfred，阿仁 / 謝菲 同場）</td><td class="lc">Parade Ring</td></tr>
+    <tr><td class="tc">16:47 – 16:55</td><td>賽馬離圈 → 就位賽道</td><td class="lc">PR → Turf</td></tr>
+    <tr><td class="tc">16:55</td><td><span class="tag t-race">賽事</span> <b>Race 9：The FWD QEII Cup</b></td><td class="lc">Turf</td></tr>
+    <tr><td class="tc">17:00 – 17:10</td><td><span class="s2">⭐⭐</span> <span class="tag t-vip">頒獎</span> <span class="tag t-art">藝人</span> <b>FWD QEII Cup 賽道頒獎</b>（Pakho + VIPs + Group Photo + National Anthem）</td><td class="lc">Turf 頒獎台</td></tr>
+  </tbody></table>
+</div>
+</div>
+
+<!-- JCB -->
+<div id="panel-jcb" class="panel">
+<div class="card">
+  <div class="card-head"><h2>📸 Barry（Landscape）＆ 細佬（Portrait）</h2><div class="role">JC Box 馬會廂房 全日拍攝（內外）</div></div>
+  <div class="note note-red">⭐⭐ <b>JC Box Toasting 環節極之重要！</b> 全日多個 Toasting Ceremony，VIP 及藝人齊集，每次必須提前就位，不可錯過。<br>三大重點：<b>12:38 Opening Toasting ／ 16:05 Champions Mile Toasting ／ 17:05 QEII Cup Toasting</b></div>
+  <div class="slabel">上午</div>
+  <table><thead><tr><th>時間</th><th>活動</th></tr></thead><tbody>
+    <tr><td class="tc">11:00</td><td>就位 — Guest Reception 開始</td></tr>
+    <tr><td class="tc">12:00</td><td>Luncheon 開始，全場拍攝</td></tr>
+    <tr><td class="tc">12:05 – 12:25</td><td>🎤 Live Band</td></tr>
+    <tr><td class="tc">12:38 – 12:53</td><td><span class="s2">⭐⭐</span> <span class="tag t-vip">頒獎</span> <span class="tag t-art">藝人</span> <b>Opening &amp; Toasting Ceremony</b>（HKJC Chairman + FWD Group CEO + Hwasa + Pakho + 所有 VIP）</td></tr>
+  </tbody></table>
+  <div class="slabel">下午（早）</div>
+  <table><thead><tr><th>時間</th><th>活動</th></tr></thead><tbody>
+    <tr><td class="tc">13:10 – 13:15</td><td><span class="tag t-vip">頒獎</span> Race 1 Toasting Ceremony</td></tr>
+    <tr><td class="tc">13:15 – 13:20</td><td><span class="tag t-vip">頒獎</span> Race 2 Toasting Ceremony</td></tr>
+    <tr><td class="tc">13:35 – 13:40</td><td><span class="s1">⭐</span> <span class="tag t-art">藝人</span> <b>Hwasa Stage Chit Chat</b></td></tr>
+    <tr><td class="tc">13:40 – 13:45</td><td><span class="tag t-vip">頒獎</span> Race 3 Toasting Ceremony</td></tr>
+    <tr><td class="tc">13:45 – 13:55</td><td>🎤 Live Band</td></tr>
+    <tr><td class="tc">14:05 – 14:10</td><td>Racing Specialist Sharing（Race 5 前瞻）</td></tr>
+    <tr><td class="tc">14:10 – 14:15</td><td><span class="tag t-vip">頒獎</span> Race 4 Toasting Ceremony</td></tr>
+    <tr><td class="tc">14:20 – 14:30</td><td><span class="s1">⭐</span> <span class="tag t-perf">表演</span> <b>雜技舞蹈表演 Acrobat Dance Performance</b></td></tr>
+    <tr><td class="tc">14:40 – 14:45</td><td><span class="s1">⭐</span> <span class="tag t-art">藝人</span> <b>Stephy Tang Stage Chit Chat</b></td></tr>
+    <tr><td class="tc">14:45 – 15:05</td><td>🎤 Live Band</td></tr>
+    <tr><td class="tc">15:20 – 15:25</td><td><span class="tag t-vip">頒獎</span> Race 6 Toasting Ceremony</td></tr>
+    <tr><td class="tc">15:25 – 15:40</td><td>🎤 Live Band</td></tr>
+  </tbody></table>
+  <div class="slabel">下午（晚）</div>
+  <table><thead><tr><th>時間</th><th>活動</th></tr></thead><tbody>
+    <tr><td class="tc">16:05 – 16:10</td><td><span class="s2">⭐⭐</span> <span class="tag t-vip">頒獎</span> <span class="tag t-art">藝人</span> <b>FWD Champions Mile Toasting Ceremony</b>（HKJC Chairman + FWD 管理層 + Hwasa + Pakho + Winning Owner）</td></tr>
+    <tr><td class="tc">16:05 – 16:10</td><td><span class="s1">⭐</span> <span class="tag t-art">藝人</span> <b>Pakho Chau Stage Chit Chat</b></td></tr>
+    <tr><td class="tc">16:25 – 16:30</td><td><span class="s1">⭐</span> <span class="tag t-card">交卡</span> <b>💾 細佬 交卡予剪接師（Reel 素材）@ JC Box</b>　｜　Nic 同步到 JC Box 交卡</td></tr>
+    <tr><td class="tc">16:25 – 16:35</td><td>Racing Specialist Sharing（Race 9 前瞻）</td></tr>
+    <tr><td class="tc">16:30 – 16:40</td><td>🎤 Live Band</td></tr>
+    <tr><td class="tc">16:30 – 16:35</td><td><span class="tag t-vip">頒獎</span> Race 8 Toasting Ceremony</td></tr>
+    <tr><td class="tc">17:05 – 17:20</td><td><span class="s2">⭐⭐</span> <span class="tag t-vip">頒獎</span> <span class="tag t-art">藝人</span> <b>FWD QEII Cup Toasting Ceremony</b>（HKJC Chairman + FWD 管理層 + Pakho + Winning Owner）</td></tr>
+    <tr><td class="tc">17:20 – 17:30</td><td>🎤 Live Band + Racing Specialist Sharing（Race 10 &amp; 11）</td></tr>
+    <tr><td class="tc">17:45 – 17:50</td><td><span class="tag t-vip">頒獎</span> Race 10 Toasting Ceremony</td></tr>
+    <tr><td class="tc">17:50 – 18:05</td><td>🎤 Live Band</td></tr>
+    <tr><td class="tc">18:20 – 18:25</td><td><span class="tag t-vip">頒獎</span> Race 11 Toasting Ceremony</td></tr>
+    <tr><td class="tc">18:25 – 18:30</td><td>MC Wrap Up — 全日完結</td></tr>
+  </tbody></table>
+</div>
+</div>
+
+<!-- CC -->
+<div id="panel-cc" class="panel">
+<div class="card">
+  <div class="card-head"><h2>🎭 恆仔（Landscape）＆ Nic（Portrait）</h2><div class="role">Champion Circle 駿星匯 全日拍攝（第一座看台 3/F）</div></div>
+  <div class="note note-red">⭐⭐ <b>14:40 – 15:05 最重要時段</b>，Alfred ＆ Mandy 同場到訪，謝菲及 Jarvis 亦在場。恆仔/Nic 主力拍整體環境，藝人攝影師各跟自己藝人，素材不共用。</div>
+  <div class="note note-info">💾 <b>Nic：16:25 – 16:30</b> 前往 JC Box 交卡予剪接師。<b>16:30 交卡完畢即時返回 Champion Circle（4/F ＆ 4m 層）繼續拍攝。</b></div>
+  <div class="slabel">上午（彩排）</div>
+  <table><thead><tr><th>時間</th><th>活動</th></tr></thead><tbody>
+    <tr><td class="tc">10:00 – 10:30</td><td>Sound Check / Dancer Rehearsal / MC Rehearsal</td></tr>
+    <tr><td class="tc">10:30 – 10:45</td><td>MC Mic Test</td></tr>
+    <tr><td class="tc">11:15</td><td>就位 — Reception 開始</td></tr>
+  </tbody></table>
+  <div class="slabel">午間</div>
+  <table><thead><tr><th>時間</th><th>活動</th></tr></thead><tbody>
+    <tr><td class="tc">12:00 – 12:05</td><td>MC Welcome Remarks + Jeff Wong（FWD）Opening Speech</td></tr>
+    <tr><td class="tc">12:05 – 12:30</td><td>🎤 Live Band</td></tr>
+    <tr><td class="tc">12:10 – 12:20</td><td><span class="tag t-vip">頒獎</span> Toasting + Group Photo（TA Management）</td></tr>
+    <tr><td class="tc">12:20 – 12:30</td><td>MC Chit Chat（介紹當日節目）</td></tr>
+    <tr><td class="tc">~13:00</td><td>MC Race 2 Announcement</td></tr>
+    <tr><td class="tc">13:10 – 13:20</td><td><span class="tag t-vip">頒獎</span> Race 1 &amp; 2 Toasting Ceremony</td></tr>
+    <tr><td class="tc">13:35 – 13:40</td><td><span class="s1">⭐</span> <span class="tag t-art">藝人</span> <b>Hwasa Stage Chit Chat</b></td></tr>
+    <tr><td class="tc">~14:00</td><td>MC Race 4 Announcement + Race 3 Toasting</td></tr>
+    <tr><td class="tc">14:20 – 14:35</td><td><span class="s1">⭐</span> <span class="tag t-perf">表演</span> <b>Emcee Chit Chat with Arvin + Singing Performance（3首）</b></td></tr>
+  </tbody></table>
+  <div class="slabel">下午（重點時段）</div>
+  <table><thead><tr><th>時間</th><th>活動</th></tr></thead><tbody>
+    <tr><td class="tc">14:40 – 14:45</td><td><span class="s1">⭐</span> <span class="tag t-art">藝人</span> <b>Stephy Tang Stage Chit Chat</b></td></tr>
+    <tr><td class="tc">14:40 – 14:58</td><td><span class="s2">⭐⭐</span> <span class="tag t-art">藝人</span> <b>Alfred Hui ＆ Mandy 到訪 Champion Circle</b>（Choco Tasting + VIP 互動）<br><small style="color:#6b7280">謝菲/Jarvis 同場各跟自己藝人，恆仔/Nic 拍整體環境，素材不共用</small></td></tr>
+    <tr><td class="tc">14:58 – 15:05</td><td><span class="s2">⭐⭐</span> <span class="tag t-perf">表演</span> <span class="tag t-art">藝人</span> <b>Alfred ＆ Mandy 表演 / 互動環節</b></td></tr>
+    <tr><td class="tc">15:35 – 15:45</td><td>MC Chit Chat（Fun Fact × 5）</td></tr>
+    <tr><td class="tc">~15:45 – 16:00</td><td>🎤 Live Band</td></tr>
+    <tr><td class="tc">~16:00</td><td>MC Race 7 Announcement</td></tr>
+    <tr><td class="tc">16:25 – 16:30</td><td><span class="tag t-card">交卡</span> <b>💾 Nic 前往 JC Box 交卡予剪接師</b></td></tr>
+    <tr><td class="tc">16:30</td><td>🔄 <b>Nic 交卡完畢 → 即時返回 Champion Circle（4/F ＆ 4m 層）拍攝</b></td></tr>
+    <tr><td class="tc">16:45 – 16:55</td><td>MC Chit Chat（Fun Fact × 3）</td></tr>
+    <tr><td class="tc">17:25 – 17:50</td><td>🎤 <b>Live Band（The Oneders）</b></td></tr>
+  </tbody></table>
+</div>
+</div>
+
+<!-- HWASA -->
+<div id="panel-hwasa" class="panel">
+<div class="card">
+  <div class="card-head"><h2>🎤 阿健　｜　跟隨 Hwasa</h2><div class="role">Landscape Only　｜　任務完結：約 16:25 – 16:35（Hwasa 離場）</div></div>
+  <div class="note note-warn">⚠️ Race 7 賽道頒獎（15:55）及 Champions Mile Toasting（16:05）是最後兩個重要場口，必須跟至完成。</div>
+  <div class="note note-green">📷 <b>廂房拍攝要求：</b>進入每個廂房前，先拍門口房號作間隔；每間廂房必須拍一個 Wide Shot 交帶整體環境。</div>
+  <div class="note note-purple">🔁 <b>重叠提示：</b>當 Hwasa 到訪任何區域時，該區負責攝影師繼續拍整體環境，阿健只需專注拍 Hwasa。兩組素材獨立，不會共用。</div>
+  <div class="slabel">早上</div>
+  <table><thead><tr><th>時間</th><th>活動</th><th>地點</th></tr></thead><tbody>
+    <tr><td class="tc">08:00</td><td>Hwasa 抵達沙田馬場（紅門入場）</td><td class="lc">入口 → Powder Room</td></tr>
+    <tr><td class="tc">10:45 – 11:00</td><td>宣傳片拍攝（Video Shooting）</td><td class="lc">場內指定位置</td></tr>
+    <tr><td class="tc">11:15</td><td>進入 OP Betting Hall 待命</td><td class="lc">OP Betting Hall</td></tr>
+    <tr><td class="tc">11:30 – 11:45</td><td>待命（Pakho 演出中）</td><td class="lc">Parade Ring 旁</td></tr>
+    <tr><td class="tc">11:45 – 12:00</td><td><span class="s2">⭐⭐</span> <span class="tag t-perf">表演</span> <b>Hwasa 開幕表演（3首歌）</b></td><td class="lc">Parade Ring</td></tr>
+    <tr><td class="tc">12:00 – 12:05</td><td>Touch up</td><td class="lc">後台</td></tr>
+    <tr><td class="tc">12:05 – 12:15</td><td><span class="s1">⭐</span> Photo Session with HKJC Management</td><td class="lc">Owners Pavilion G/F</td></tr>
+  </tbody></table>
+  <div class="slabel">午間</div>
+  <table><thead><tr><th>時間</th><th>活動</th><th>地點</th></tr></thead><tbody>
+    <tr><td class="tc">12:30 – 12:35</td><td>移動至 JC Box 待命</td><td class="lc">JC Box</td></tr>
+    <tr><td class="tc">12:50 – 12:55</td><td><span class="s2">⭐⭐</span> <span class="tag t-vip">頒獎</span> <b>Opening Toasting Ceremony</b>（Hwasa + Pakho + Stephy + VIPs，阿健/JJ/阿仁 同場）</td><td class="lc">JC Box Stage</td></tr>
+    <tr><td class="tc">13:05 – 13:15</td><td><span class="tag t-med">媒體</span> 媒體採訪</td><td class="lc">JC Box Foyer</td></tr>
+    <tr><td class="tc">13:15 – 13:17</td><td><span class="tag t-med">媒體</span> Hwasa ＆ Pakho 媒體合照</td><td class="lc">JC Box Foyer</td></tr>
+    <tr><td class="tc">13:35 – 13:40</td><td><span class="s1">⭐</span> <span class="tag t-perf">表演</span> <b>Hwasa Stage Chit Chat</b></td><td class="lc">JC Box Stage</td></tr>
+    <tr><td class="tc">14:00 – 14:20</td><td>Photo Session with FWD Guests</td><td class="lc">JC Box 內</td></tr>
+    <tr><td class="tc">14:25 – 14:35</td><td><span class="tag t-med">媒體</span> Social Interview</td><td class="lc">JC Box 區域</td></tr>
+  </tbody></table>
+  <div class="slabel">下午</div>
+  <table><thead><tr><th>時間</th><th>活動</th><th>地點</th></tr></thead><tbody>
+    <tr><td class="tc">14:40 – 14:47</td><td>巡訪廂房（拍門口房號 + Wide Shot）</td><td class="lc">6/F Fei Ngo Shan</td></tr>
+    <tr><td class="tc">14:47 – 14:54</td><td>巡訪廂房（拍門口房號 + Wide Shot）</td><td class="lc">6/F Pat Sin Range</td></tr>
+    <tr><td class="tc">14:54 – 15:01</td><td>巡訪廂房（拍門口房號 + Wide Shot）</td><td class="lc">6/F Lion Rock</td></tr>
+    <tr><td class="tc">15:20</td><td>待命 → Powder Room → Parade Ring</td><td class="lc">—</td></tr>
+    <tr><td class="tc">15:35 – 15:40</td><td><span class="s1">⭐</span> <span class="tag t-vip">頒獎</span> <b>FWD Champions Mile「最佳儀容馬」</b>（Hwasa 出席）</td><td class="lc">Parade Ring</td></tr>
+    <tr><td class="tc">15:45 – 16:00</td><td>觀看 Race 7</td><td class="lc">看台</td></tr>
+    <tr><td class="tc">15:55 – 16:00</td><td><span class="s2">⭐⭐</span> <span class="tag t-vip">頒獎</span> <b>FWD Champions Mile 賽道頒獎</b>（Hwasa 出席）</td><td class="lc">Turf 頒獎台</td></tr>
+    <tr><td class="tc">16:05 – 16:10</td><td><span class="s2">⭐⭐</span> <span class="tag t-vip">頒獎</span> <b>FWD Champions Mile Toasting Ceremony</b>（Hwasa 出席）</td><td class="lc">JC Box Stage</td></tr>
+    <tr><td class="tc">~16:25 – 16:35</td><td><span class="tag t-end">離場</span> <b>🚪 Hwasa 離場 — 阿健任務完結</b></td><td class="lc">紅門出口</td></tr>
+  </tbody></table>
+</div>
+</div>
+
+<!-- PAKHO -->
+<div id="panel-pakho" class="panel">
+<div class="card">
+  <div class="card-head"><h2>🎤 JJ　｜　跟隨 Pakho Chau 周柏豪</h2><div class="role">Landscape Only　｜　任務完結：約 17:20（QEII Cup Toasting 後）</div></div>
+  <div class="note note-warn">⚠️ Pakho 比 Hwasa 逗留更長，需跟至 17:20。Race 7 賽道頒獎（15:55）、Champions Mile Toasting（16:05）及 QEII Cup Toasting（17:05）均有 Pakho 出席。</div>
+  <div class="note note-green">📷 <b>廂房拍攝要求：</b>進入每個廂房前，先拍門口房號作間隔；每間廂房必須拍一個 Wide Shot 交帶整體環境。</div>
+  <div class="note note-purple">🔁 <b>重叠提示：</b>當 Pakho 到訪任何區域時，該區負責攝影師繼續拍整體環境，JJ 只需專注拍 Pakho。兩組素材獨立，不會共用。</div>
+  <div class="slabel">早上</div>
+  <table><thead><tr><th>時間</th><th>活動</th><th>地點</th></tr></thead><tbody>
+    <tr><td class="tc">08:00</td><td>Pakho 抵達沙田馬場</td><td class="lc">入口 → Powder Room</td></tr>
+    <tr><td class="tc">11:00 – 11:15</td><td>宣傳片拍攝（Video Shooting）</td><td class="lc">場內指定位置</td></tr>
+    <tr><td class="tc">11:15</td><td>進入 OP Betting Hall 待命</td><td class="lc">OP Betting Hall</td></tr>
+    <tr><td class="tc">11:30 – 11:45</td><td><span class="s2">⭐⭐</span> <span class="tag t-perf">表演</span> <b>Pakho Chau 開幕表演（3首歌）</b></td><td class="lc">Parade Ring</td></tr>
+    <tr><td class="tc">11:45 – 12:00</td><td>Touch up（Hwasa 演出中）</td><td class="lc">後台</td></tr>
+    <tr><td class="tc">12:05 – 12:15</td><td><span class="s1">⭐</span> Photo Session with HKJC Management</td><td class="lc">Owners Pavilion G/F</td></tr>
+  </tbody></table>
+  <div class="slabel">午間</div>
+  <table><thead><tr><th>時間</th><th>活動</th><th>地點</th></tr></thead><tbody>
+    <tr><td class="tc">12:30 – 12:35</td><td>移動至 JC Box 待命</td><td class="lc">JC Box</td></tr>
+    <tr><td class="tc">12:50 – 12:55</td><td><span class="s2">⭐⭐</span> <span class="tag t-vip">頒獎</span> <b>Opening Toasting Ceremony</b></td><td class="lc">JC Box Stage</td></tr>
+    <tr><td class="tc">13:05 – 13:15</td><td><span class="tag t-med">媒體</span> Social Interview</td><td class="lc">JC Box 區域</td></tr>
+    <tr><td class="tc">13:15 – 13:17</td><td><span class="tag t-med">媒體</span> Pakho ＆ Hwasa 媒體合照</td><td class="lc">JC Box Foyer</td></tr>
+    <tr><td class="tc">13:17 – 13:27</td><td><span class="tag t-med">媒體</span> 媒體採訪</td><td class="lc">JC Box Foyer</td></tr>
+    <tr><td class="tc">13:35 – 14:20</td><td>Photo Session with FWD Guests</td><td class="lc">JC Box 內</td></tr>
+    <tr><td class="tc">14:40 – 14:45</td><td><span class="s1">⭐</span> <span class="tag t-perf">表演</span> <b>Pakho Stage Chit Chat</b></td><td class="lc">JC Box Stage</td></tr>
+    <tr><td class="tc">14:45 – 15:05</td><td>VIP Photo Session</td><td class="lc">JC Box Foyer</td></tr>
+    <tr><td class="tc">15:20 – 15:35</td><td>Photo Session with HKJC Guests</td><td class="lc">2/F Private Box Balcony</td></tr>
+  </tbody></table>
+  <div class="slabel">下午</div>
+  <table><thead><tr><th>時間</th><th>活動</th><th>地點</th></tr></thead><tbody>
+    <tr><td class="tc">15:35 – 15:40</td><td>待命（Champions Mile 最佳儀容馬頒獎）</td><td class="lc">Parade Ring 附近</td></tr>
+    <tr><td class="tc">15:45 – 16:00</td><td>觀看 Race 7</td><td class="lc">看台</td></tr>
+    <tr><td class="tc">15:55 – 16:00</td><td><span class="s2">⭐⭐</span> <span class="tag t-vip">頒獎</span> <b>FWD Champions Mile 賽道頒獎</b>（Pakho 出席）</td><td class="lc">Turf 頒獎台</td></tr>
+    <tr><td class="tc">16:05 – 16:10</td><td><span class="s2">⭐⭐</span> <span class="tag t-vip">頒獎</span> <b>FWD Champions Mile Toasting Ceremony</b>（Pakho 出席）</td><td class="lc">JC Box Stage</td></tr>
+    <tr><td class="tc">16:10 – 16:15</td><td><span class="s1">⭐</span> <span class="tag t-perf">表演</span> <b>Pakho Stage Chit Chat</b></td><td class="lc">JC Box Stage</td></tr>
+    <tr><td class="tc">16:20 – 16:30</td><td>巡訪廂房（拍門口房號 + Wide Shot）</td><td class="lc">4/F Genso</td></tr>
+    <tr><td class="tc">16:45 – 16:55</td><td>觀看 Race 9</td><td class="lc">看台</td></tr>
+    <tr><td class="tc">17:00 – 17:08</td><td><span class="s2">⭐⭐</span> <span class="tag t-vip">頒獎</span> <b>FWD QEII Cup Toasting</b>（Pakho 出席）</td><td class="lc">JC Box Stage</td></tr>
+    <tr><td class="tc">17:15 – 17:20</td><td><span class="s1">⭐</span> QEII Cup Trophy Presentation（Pakho 出席）</td><td class="lc">JC Box</td></tr>
+    <tr><td class="tc">~17:20</td><td><span class="tag t-end">離場</span> <b>🚪 Pakho 任務完成 — JJ 任務完結</b></td><td class="lc">—</td></tr>
+  </tbody></table>
+</div>
+</div>
+
+<!-- MANDY -->
+<div id="panel-mandy" class="panel">
+<div class="card">
+  <div class="card-head"><h2>🎤 Jarvis　｜　跟隨 Mandy</h2><div class="role">Landscape Only　｜　動線：6/F F系列廂房、Hay Market、Champion Circle、Parade Ring</div></div>
+  <div class="note note-warn">⚠️ Mandy 動線極密集，由 12:00 起連續巡訪廂房，需緊貼跟隨。</div>
+  <div class="note note-green">📷 <b>廂房拍攝要求：</b>進入每個廂房前，先拍門口房號作間隔；每間廂房必須拍一個 Wide Shot 交帶整體環境。</div>
+  <div class="note note-purple">🔁 <b>重叠提示：</b>當 Mandy 到訪任何區域（包括 Champion Circle），該區負責攝影師繼續拍整體環境，Jarvis 只需專注拍 Mandy。兩組素材獨立，不會共用。</div>
+  <div class="slabel">午間廂房（第一輪）</div>
+  <table><thead><tr><th>時間</th><th>地點</th></tr></thead><tbody>
+    <tr><td class="tc">12:00 – 12:05</td><td>6/F Lion Rock（獅子山）</td></tr>
+    <tr><td class="tc">12:05 – 12:10</td><td>6/F Fei Ngo Shan（飛鵝山）</td></tr>
+    <tr><td class="tc">12:10 – 12:15</td><td>6/F Pat Sin Range（八仙嶺）</td></tr>
+    <tr><td class="tc">12:20 – 12:30</td><td>4/F Double Haven（雙廊）</td></tr>
+    <tr><td class="tc">12:40 – 12:50</td><td><span class="tag t-med">媒體</span> 媒體採訪 @ JC Box Foyer</td></tr>
+  </tbody></table>
+  <div class="slabel">下午廂房（F 系列）</div>
+  <table><thead><tr><th>時間</th><th>地點</th></tr></thead><tbody>
+    <tr><td class="tc">13:05 – 13:12</td><td>6/F F638</td></tr>
+    <tr><td class="tc">13:12 – 13:19</td><td>6/F F637</td></tr>
+    <tr><td class="tc">13:19 – 13:30</td><td>6/F F635-636</td></tr>
+    <tr><td class="tc">13:35 – 13:42</td><td>6/F F634</td></tr>
+    <tr><td class="tc">13:42 – 13:49</td><td>6/F F633</td></tr>
+    <tr><td class="tc">13:49 – 13:56</td><td>6/F F632</td></tr>
+    <tr><td class="tc">14:05 – 14:12</td><td>6/F F631</td></tr>
+    <tr><td class="tc">14:12 – 14:19</td><td>6/F F630</td></tr>
+    <tr><td class="tc">14:23 – 14:28</td><td>Min Ma Ting（鳴馬廳）</td></tr>
+  </tbody></table>
+  <div class="slabel">重點活動</div>
+  <table><thead><tr><th>時間</th><th>活動</th><th>地點</th></tr></thead><tbody>
+    <tr><td class="tc">14:40 – 14:58</td><td><span class="s2">⭐⭐</span> <span class="tag t-art">藝人</span> <b>Mandy ＆ Alfred @ Champion Circle</b>（Choco Tasting，謝菲/恆仔/Nic 同場，各跟自己藝人）</td><td class="lc">Champion Circle</td></tr>
+    <tr><td class="tc">14:58 – 15:05</td><td><span class="s2">⭐⭐</span> <span class="tag t-perf">表演</span> <b>Mandy ＆ Alfred 表演環節</b></td><td class="lc">Champion Circle</td></tr>
+    <tr><td class="tc">15:15 – 15:20</td><td>巡訪廂房（拍門口房號 + Wide Shot）</td><td class="lc">PH2（百合廳廂房 2）</td></tr>
+    <tr><td class="tc">15:35 – 15:40</td><td><span class="s2">⭐⭐</span> <span class="tag t-vip">頒獎</span> <b>FWD Champions Mile「最佳儀容馬」頒獎，Mandy 出席</b>（阿寶/阿德/阿仁 同場）</td><td class="lc">Parade Ring</td></tr>
+  </tbody></table>
+  <div class="slabel">傍晚廂房（B 系列 + Hay Market）</div>
+  <table><thead><tr><th>時間</th><th>地點</th></tr></thead><tbody>
+    <tr><td class="tc">15:50 – 15:55</td><td>B201</td></tr>
+    <tr><td class="tc">15:55 – 16:00</td><td>B202</td></tr>
+    <tr><td class="tc">16:00 – 16:05</td><td>B203</td></tr>
+    <tr><td class="tc">16:05 – 16:10</td><td>B204</td></tr>
+    <tr><td class="tc">16:40 – 16:45</td><td>Ace Suite</td></tr>
+    <tr><td class="tc">16:45 – 16:50</td><td>Box Seat</td></tr>
+    <tr><td class="tc">17:00 – 17:08</td><td>English Zone（Hay Market）</td></tr>
+    <tr><td class="tc">17:15 – 17:25</td><td>Min Ma Ting / 3/F Izakaya</td></tr>
+    <tr><td class="tc">17:25 – 17:35</td><td>3/F Genso</td></tr>
+  </tbody></table>
+</div>
+</div>
+
+<!-- STEPHY -->
+<div id="panel-stephy" class="panel">
+<div class="card">
+  <div class="card-head"><h2>🎤 阿仁　｜　跟隨 Stephy Tang</h2><div class="role">Landscape Only　｜　動線：JC Box、B 系列廂房、Parade Ring</div></div>
+  <div class="note note-warn">⚠️ Stephy 在 <b>15:35</b> 及 <b>16:45</b> 各出席一場 Parade Ring 頒獎，必須準時移動到位。</div>
+  <div class="note note-green">📷 <b>廂房拍攝要求：</b>進入每個廂房前，先拍門口房號作間隔；每間廂房必須拍一個 Wide Shot 交帶整體環境。</div>
+  <div class="note note-purple">🔁 <b>重叠提示：</b>當 Stephy 到訪任何區域時，該區負責攝影師繼續拍整體環境，阿仁只需專注拍 Stephy。兩組素材獨立，不會共用。</div>
+  <div class="slabel">午間</div>
+  <table><thead><tr><th>時間</th><th>活動</th><th>地點</th></tr></thead><tbody>
+    <tr><td class="tc">12:15 – 12:30</td><td><span class="tag t-med">媒體</span> 媒體採訪</td><td class="lc">JC Box 附近</td></tr>
+    <tr><td class="tc">12:50 – 12:55</td><td><span class="s2">⭐⭐</span> <span class="tag t-vip">頒獎</span> <b>Opening Toasting Ceremony</b>（Stephy + Hwasa + Pakho + VIPs）</td><td class="lc">JC Box Stage</td></tr>
+  </tbody></table>
+  <div class="slabel">廂房巡訪</div>
+  <table><thead><tr><th>時間</th><th>地點</th></tr></thead><tbody>
+    <tr><td class="tc">13:05 – 13:10</td><td>B201</td></tr>
+    <tr><td class="tc">13:10 – 13:15</td><td>B202</td></tr>
+    <tr><td class="tc">13:15 – 13:20</td><td>B203</td></tr>
+    <tr><td class="tc">13:20 – 13:25</td><td>B204</td></tr>
+    <tr><td class="tc">13:35 – 13:45</td><td>4/F Double Haven（雙廊）</td></tr>
+  </tbody></table>
+  <div class="slabel">重點活動</div>
+  <table><thead><tr><th>時間</th><th>活動</th><th>地點</th></tr></thead><tbody>
+    <tr><td class="tc">14:40 – 14:45</td><td><span class="s1">⭐</span> <span class="tag t-perf">表演</span> <b>Stephy Stage Chit Chat</b></td><td class="lc">JC Box Stage</td></tr>
+    <tr><td class="tc">14:45 – 15:05</td><td>VIP Photo Session</td><td class="lc">JC Box Foyer</td></tr>
+    <tr><td class="tc">15:20 – 15:25</td><td><span class="s1">⭐</span> <span class="tag t-vip">頒獎</span> <b>Stephy Stage Toasting for Race 6</b></td><td class="lc">JC Box Stage</td></tr>
+    <tr><td class="tc">15:35 – 15:40</td><td><span class="s2">⭐⭐</span> <span class="tag t-vip">頒獎</span> <b>FWD Champions Mile「最佳儀容馬」，Stephy 出席</b>（阿寶/阿德/Jarvis 同場）</td><td class="lc">Parade Ring</td></tr>
+    <tr><td class="tc">15:40 – 16:40</td><td style="color:#9ca3af;font-style:italic">休息 / 待命</td><td class="lc">—</td></tr>
+    <tr><td class="tc">16:45 – 16:50</td><td><span class="s2">⭐⭐</span> <span class="tag t-vip">頒獎</span> <b>FWD QEII Cup「最佳儀容馬」，Stephy ＆ Alfred 出席</b>（阿寶/阿德/謝菲 同場）</td><td class="lc">Parade Ring</td></tr>
+  </tbody></table>
+</div>
+</div>
+
+<!-- ALFRED -->
+<div id="panel-alfred" class="panel">
+<div class="card">
+  <div class="card-head"><h2>🎤 謝菲　｜　跟隨 Alfred Hui</h2><div class="role">Landscape Only　｜　動線：B 系列廂房、6/F F系列廂房、Champion Circle、Parade Ring</div></div>
+  <div class="note note-warn">⚠️ Alfred 動線密集，下午巡訪大量廂房。<b>14:40–15:05 @ Champion Circle</b> 及 <b>16:45 @ Parade Ring</b> 是重點場口。</div>
+  <div class="note note-green">📷 <b>廂房拍攝要求：</b>進入每個廂房前，先拍門口房號作間隔；每間廂房必須拍一個 Wide Shot 交帶整體環境。</div>
+  <div class="note note-purple">🔁 <b>重叠提示：</b>當 Alfred 到訪任何區域（包括 Champion Circle），該區負責攝影師繼續拍整體環境，謝菲只需專注拍 Alfred。兩組素材獨立，不會共用。</div>
+  <div class="slabel">午間廂房（B 系列）</div>
+  <table><thead><tr><th>時間</th><th>活動</th><th>地點</th></tr></thead><tbody>
+    <tr><td class="tc">12:00 – 12:05</td><td>巡訪廂房（拍門口房號 + Wide Shot）</td><td class="lc">B201</td></tr>
+    <tr><td class="tc">12:05 – 12:10</td><td>巡訪廂房（拍門口房號 + Wide Shot）</td><td class="lc">B202</td></tr>
+    <tr><td class="tc">12:10 – 12:15</td><td>巡訪廂房（拍門口房號 + Wide Shot）</td><td class="lc">B203</td></tr>
+    <tr><td class="tc">12:20 – 12:30</td><td>巡訪廂房（拍門口房號 + Wide Shot）</td><td class="lc">B204</td></tr>
+    <tr><td class="tc">12:30 – 12:40</td><td><span class="tag t-med">媒體</span> 媒體採訪</td><td class="lc">JC Box Foyer</td></tr>
+    <tr><td class="tc">12:50 – 13:00</td><td>巡訪廂房（拍門口房號 + Wide Shot）</td><td class="lc">4/F Double Haven（雙廊）</td></tr>
+    <tr><td class="tc">13:05 – 13:10</td><td>巡訪廂房（拍門口房號 + Wide Shot）</td><td class="lc">6/F Lion Rock（獅子山）</td></tr>
+    <tr><td class="tc">13:10 – 13:15</td><td>巡訪廂房（拍門口房號 + Wide Shot）</td><td class="lc">6/F Fei Ngo Shan（飛鵝山）</td></tr>
+    <tr><td class="tc">13:15 – 13:25</td><td>巡訪廂房（拍門口房號 + Wide Shot）</td><td class="lc">6/F Pat Sin Range（八仙嶺）</td></tr>
+    <tr><td class="tc">13:35 – 13:45</td><td>巡訪廂房（拍門口房號 + Wide Shot）</td><td class="lc">3/F Izakaya（居酒屋）</td></tr>
+    <tr><td class="tc">13:45 – 13:55</td><td>巡訪廂房（拍門口房號 + Wide Shot）</td><td class="lc">4/F Fudo Town</td></tr>
+  </tbody></table>
+  <div class="slabel">重點活動</div>
+  <table><thead><tr><th>時間</th><th>活動</th><th>地點</th></tr></thead><tbody>
+    <tr><td class="tc">14:40 – 14:58</td><td><span class="s2">⭐⭐</span> <span class="tag t-art">藝人</span> <b>Alfred ＆ Mandy @ Champion Circle</b>（Choco Tasting，Jarvis/恆仔/Nic 同場，各跟自己藝人）</td><td class="lc">Champion Circle</td></tr>
+    <tr><td class="tc">14:58 – 15:05</td><td><span class="s2">⭐⭐</span> <span class="tag t-perf">表演</span> <b>Alfred ＆ Mandy 表演環節</b></td><td class="lc">Champion Circle</td></tr>
+    <tr><td class="tc">16:45 – 16:50</td><td><span class="s2">⭐⭐</span> <span class="tag t-vip">頒獎</span> <b>FWD QEII Cup「最佳儀容馬」，Alfred ＆ Stephy 出席</b>（阿寶/阿德/阿仁 同場）</td><td class="lc">Parade Ring</td></tr>
+  </tbody></table>
+  <div class="slabel">下午廂房（F 系列）</div>
+  <table><thead><tr><th>時間</th><th>地點</th></tr></thead><tbody>
+    <tr><td class="tc">15:15 – 15:22</td><td>6/F F638</td></tr>
+    <tr><td class="tc">15:22 – 15:29</td><td>6/F F637</td></tr>
+    <tr><td class="tc">15:29 – 15:36</td><td>6/F F634</td></tr>
+    <tr><td class="tc">15:36 – 15:43</td><td>6/F F633</td></tr>
+    <tr><td class="tc">15:48 – 15:58</td><td>6/F F635-636</td></tr>
+    <tr><td class="tc">15:58 – 16:05</td><td>6/F F632</td></tr>
+    <tr><td class="tc">16:05 – 16:12</td><td>6/F F631</td></tr>
+    <tr><td class="tc">16:12 – 16:19</td><td>6/F F630</td></tr>
+    <tr><td class="tc">16:23 – 16:30</td><td>Min Ma Ting（鳴馬廳）</td></tr>
+  </tbody></table>
+  <div class="slabel">傍晚廂房（Hay Market）</div>
+  <table><thead><tr><th>時間</th><th>地點</th></tr></thead><tbody>
+    <tr><td class="tc">17:00 – 17:08</td><td>PH2（百合廳廂房 2）</td></tr>
+    <tr><td class="tc">17:15 – 17:20</td><td>Box Seats</td></tr>
+    <tr><td class="tc">17:20 – 17:25</td><td>Ace Suite</td></tr>
+    <tr><td class="tc">17:25 – 17:35</td><td>English Zone（Hay Market）</td></tr>
+  </tbody></table>
+</div>
+</div>
+
+<!-- EQUIPMENT -->
+<div id="panel-eq" class="panel">
+  <div class="section-card">
+    <div class="section-head">🎬 拍攝規格 Recording Format</div>
+    <table class="spec-table"><tbody>
+      <tr><td class="sk">格式</td><td class="sv">XAVC S 4K</td></tr>
+      <tr><td class="sk">幀率</td><td class="sv">100P（非 S&Q 模式）</td></tr>
+      <tr><td class="sk">碼率</td><td class="sv">200M 4:2:0 8bit（暫定）</td></tr>
+      <tr><td class="sk">LOG</td><td class="sv">Cine EI</td></tr>
+      <tr><td class="sk">色彩空間</td><td class="sv">S-Gamut3.Cine / S-Log3</td></tr>
+    </tbody></table>
+  </div>
+  <div class="section-card">
+    <div class="section-head">📁 相機檔案命名設定（當日開始前完成）</div>
+    <div class="note note-red" style="margin:12px 18px 4px">⚠️ 路徑：<b>Menu &gt; 拍攝 &gt; 檔案 &gt; 檔案設定</b></div>
+    <table class="spec-table"><tbody>
+      <tr><td class="sk">檔案編號</td><td class="sv">連續</td></tr>
+      <tr><td class="sk">序列重設</td><td class="sv">當日開始前執行一次</td></tr>
+      <tr><td class="sk">檔案名稱格式</td><td class="sv">CAMID + REEL #</td></tr>
+      <tr><td class="sk">膠捲編號</td><td class="sv">001</td></tr>
+      <tr><td class="sk">相機位置</td><td class="sv">C</td></tr>
+    </tbody></table>
+    <div style="padding:10px 18px 4px;font-size:12px;font-weight:700;color:#374151;text-transform:uppercase;letter-spacing:.5px">Camera ID 對照</div>
+    <div class="camid-grid">
+      <div class="camid-item"><div class="camid-letter">A</div><div class="camid-name">阿寶</div></div>
+      <div class="camid-item"><div class="camid-letter">B</div><div class="camid-name">阿德</div></div>
+      <div class="camid-item"><div class="camid-letter">C</div><div class="camid-name">Barry</div></div>
+      <div class="camid-item"><div class="camid-letter">D</div><div class="camid-name">細佬</div></div>
+      <div class="camid-item"><div class="camid-letter">E</div><div class="camid-name">阿健</div></div>
+      <div class="camid-item"><div class="camid-letter">F</div><div class="camid-name">JJ</div></div>
+      <div class="camid-item"><div class="camid-letter">G</div><div class="camid-name">阿仁</div></div>
+      <div class="camid-item"><div class="camid-letter">H</div><div class="camid-name">Jarvis</div></div>
+      <div class="camid-item"><div class="camid-letter">I</div><div class="camid-name">謝菲</div></div>
+      <div class="camid-item"><div class="camid-letter">J</div><div class="camid-name">恆仔</div></div>
+      <div class="camid-item"><div class="camid-letter">K</div><div class="camid-name">Nic</div></div>
+    </div>
+  </div>
+  <div class="section-card">
+    <div class="section-head">💾 記憶卡 ＆ 器材須知</div>
+    <div class="note note-warn" style="margin:12px 18px">⚠️ 由於人數眾多，現場未能為所有人準備記憶卡。<b>請各位自備記憶卡，現場即抄，有快卡就用快卡。</b><br>請自備鏡袋，方便收納鏡頭、電池及記憶卡。當日放置器材的位置未必靠近各人工作範圍，請自行妥善管理。</div>
+  </div>
+  <div class="section-card">
+    <div class="section-head">👔 當日衣著規定</div>
+    <div class="dress-box">
+      ✅ <b>必須穿著：</b>有領黑色恤衫（長袖或短袖均可）＋ 長褲<br>
+      ❌ <b>不可穿著：</b><span class="no">牛仔褲</span>
+    </div>
+  </div>
+  <div class="section-card">
+    <div class="section-head">📸 各人器材清單</div>
+    <div class="eq-grid">
+      <div class="eq-card"><div class="eq-head"><h3>Barry</h3><div class="camid">Camera ID：C</div></div><div class="eq-body"><div class="eq-row"><span class="eq-label">穩定器</span><span class="eq-val">RS2 Pro</span></div><div class="eq-row"><span class="eq-label">相機</span><span class="eq-val">A7S3</span></div><div class="eq-row"><span class="eq-label">鏡頭</span><span class="eq-val">24-70mm</span></div><div class="eq-row"><span class="eq-label">鏡頭</span><span class="eq-val">16-35mm</span></div></div></div>
+      <div class="eq-card"><div class="eq-head"><h3>細佬</h3><div class="camid">Camera ID：D</div></div><div class="eq-body"><div class="eq-row"><span class="eq-label">穩定器</span><span class="eq-val">RS4 Pro</span></div><div class="eq-row"><span class="eq-label">相機</span><span class="eq-val">FX3</span></div><div class="eq-row"><span class="eq-label">鏡頭</span><span class="eq-val">24-70mm</span></div><div class="eq-row"><span class="eq-label">鏡頭</span><span class="eq-val">16-35mm</span></div><div class="eq-row"><span class="eq-label">鏡頭</span><span class="eq-val">35-150mm</span></div></div><div class="eq-note">💾 16:25 到 JC Box 交卡予剪接師</div></div>
+      <div class="eq-card"><div class="eq-head"><h3>恆仔</h3><div class="camid">Camera ID：J</div></div><div class="eq-body"><div class="eq-row"><span class="eq-label">穩定器</span><span class="eq-val">RS4</span></div><div class="eq-row"><span class="eq-label">相機</span><span class="eq-val">FX3</span></div><div class="eq-row"><span class="eq-label">鏡頭</span><span class="eq-val">Zeiss 16-28mm</span></div><div class="eq-row"><span class="eq-label">鏡頭</span><span class="eq-val">24-70mm</span></div><div class="eq-row"><span class="eq-label">鏡頭</span><span class="eq-val">70-200mm</span></div></div></div>
+      <div class="eq-card"><div class="eq-head"><h3>Nic</h3><div class="camid">Camera ID：K</div></div><div class="eq-body"><div class="eq-row"><span class="eq-label">穩定器</span><span class="eq-val">RS4</span></div><div class="eq-row"><span class="eq-label">相機</span><span class="eq-val">FX3</span></div><div class="eq-row"><span class="eq-label">鏡頭</span><span class="eq-val">24-70mm</span></div><div class="eq-row"><span class="eq-label">鏡頭</span><span class="eq-val">16-35mm</span></div></div><div class="eq-note">💾 16:25 到 JC Box 交卡<br>16:30 返 Champion Circle（4/F）</div></div>
+      <div class="eq-card"><div class="eq-head"><h3>阿健</h3><div class="camid">Camera ID：E</div></div><div class="eq-body"><div class="eq-row"><span class="eq-label">穩定器</span><span class="eq-val">RS3 Pro</span></div><div class="eq-row"><span class="eq-label">相機</span><span class="eq-val">FX3</span></div><div class="eq-row"><span class="eq-label">鏡頭</span><span class="eq-val">16-35mm</span></div><div class="eq-row"><span class="eq-label">鏡頭</span><span class="eq-val">28-75mm</span></div></div></div>
+      <div class="eq-card"><div class="eq-head"><h3>JJ</h3><div class="camid">Camera ID：F</div></div><div class="eq-body"><div class="eq-row"><span class="eq-label">穩定器</span><span class="eq-val">RS5</span></div><div class="eq-row"><span class="eq-label">相機</span><span class="eq-val">FX3</span></div><div class="eq-row"><span class="eq-label">鏡頭</span><span class="eq-val">16-35mm</span></div><div class="eq-row"><span class="eq-label">鏡頭</span><span class="eq-val">24-70mm</span></div></div></div>
+      <div class="eq-card"><div class="eq-head"><h3>阿仁</h3><div class="camid">Camera ID：G</div></div><div class="eq-body"><div class="eq-row"><span class="eq-label">穩定器</span><span class="eq-val">RS3 Pro</span></div><div class="eq-row"><span class="eq-label">相機</span><span class="eq-val">FX3</span></div><div class="eq-row"><span class="eq-label">鏡頭</span><span class="eq-val">16-35mm</span></div><div class="eq-row"><span class="eq-label">鏡頭</span><span class="eq-val">24-70mm</span></div></div></div>
+      <div class="eq-card"><div class="eq-head"><h3>阿德</h3><div class="camid">Camera ID：B</div></div><div class="eq-body"><div class="eq-row"><span class="eq-label">相機</span><span class="eq-val">FX3</span></div><div class="eq-row"><span class="eq-label">鏡頭</span><span class="eq-val">20-70mm</span></div><div class="eq-row"><span class="eq-label">鏡頭</span><span class="eq-val">35-150mm</span></div><div class="eq-row"><span class="eq-label">其他</span><span class="eq-val">DJI Pocket 4</span></div></div></div>
+      <div class="eq-card"><div class="eq-head"><h3>謝菲</h3><div class="camid">Camera ID：I</div></div><div class="eq-body"><div class="eq-row"><span class="eq-label">穩定器</span><span class="eq-val">RS3 Pro</span></div><div class="eq-row"><span class="eq-label">相機</span><span class="eq-val">FX3</span></div><div class="eq-row"><span class="eq-label">鏡頭</span><span class="eq-val">16-35mm</span></div><div class="eq-row"><span class="eq-label">鏡頭</span><span class="eq-val">24-70mm</span></div></div></div>
+      <div class="eq-card"><div class="eq-head"><h3>Jarvis</h3><div class="camid">Camera ID：H</div></div><div class="eq-body"><div class="eq-row"><span class="eq-label">穩定器</span><span class="eq-val">RS3</span></div><div class="eq-row"><span class="eq-label">相機</span><span class="eq-val">FX3</span></div><div class="eq-row"><span class="eq-label">鏡頭</span><span class="eq-val">16-28mm</span></div><div class="eq-row"><span class="eq-label">鏡頭</span><span class="eq-val">28-70mm</span></div></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- OVERLAP -->
+<div id="panel-overlap" class="panel">
+<div class="card">
+  <div class="card-head"><h2>⚠️ 多人同場重叠時段提示</h2></div>
+  <div class="note note-purple">🔁 <b>原則：</b>跟藝人的攝影師只需繼續拍自己的藝人；該區負責的攝影師繼續拍整體環境。兩組素材獨立，不會共用。</div>
+  <table class="ov-table"><thead><tr><th>時間</th><th>地點</th><th>在場人員</th><th>協調重點</th></tr></thead><tbody>
+    <tr><td class="tc">11:30 – 12:00</td><td>Parade Ring</td><td>阿寶、阿德 ＋ 阿健 ＋ JJ</td><td>JJ 主力拍 Pakho，阿健待命跟 Hwasa。阿寶/阿德 主力表演全場</td></tr>
+    <tr><td class="tc">12:50 – 12:55</td><td>JC Box Stage</td><td>Barry、細佬 ＋ 阿健 ＋ JJ ＋ 阿仁<br><b>共 5 人</b></td><td>Barry/細佬 主力 Stage 全場。阿健拍 Hwasa，JJ 拍 Pakho，阿仁拍 Stephy</td></tr>
+    <tr><td class="tc">14:40 – 15:05</td><td>Champion Circle</td><td>恆仔、Nic ＋ 謝菲 ＋ Jarvis<br><b>共 4 人</b></td><td>恆仔/Nic 主力拍整體環境。謝菲拍 Alfred，Jarvis 拍 Mandy。提前協調站位</td></tr>
+    <tr><td class="tc">15:35 – 15:40</td><td>Parade Ring</td><td>阿寶、阿德 ＋ 阿仁 ＋ Jarvis<br><b>共 4 人</b></td><td>阿寶/阿德 主力頒獎台全場。阿仁拍 Stephy，Jarvis 拍 Mandy</td></tr>
+    <tr><td class="tc">15:55 – 16:00</td><td>Turf 頒獎台</td><td>阿寶、阿德 ＋ 阿健 ＋ JJ<br><b>共 4 人</b></td><td>阿寶/阿德 主力頒獎全場。阿健拍 Hwasa，JJ 拍 Pakho</td></tr>
+    <tr><td class="tc">16:05 – 16:10</td><td>JC Box Stage</td><td>Barry、細佬 ＋ 阿健 ＋ JJ</td><td>Barry/細佬 主力 Toasting 全場。Hwasa 約 16:25 離場，阿健任務完結</td></tr>
+    <tr><td class="tc">16:25 – 16:30</td><td>JC Box</td><td>細佬 ＆ Nic 同步交卡</td><td>💾 兩人到 JC Box 交卡予剪接師。Nic 交完即時返 Champion Circle（4/F）</td></tr>
+    <tr><td class="tc">16:45 – 16:50</td><td>Parade Ring</td><td>阿寶、阿德 ＋ 阿仁 ＋ 謝菲<br><b>共 4 人</b></td><td>阿寶/阿德 主力頒獎台全場。阿仁拍 Stephy，謝菲拍 Alfred</td></tr>
+    <tr><td class="tc">17:00 – 17:10</td><td>Turf 頒獎台</td><td>阿寶、阿德 ＋ JJ</td><td>阿健已離場。阿寶/阿德 主力，JJ 拍 Pakho</td></tr>
+  </tbody></table>
+</div>
+</div>
+
+</div>
+<script>
+function show(id,btn){
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nav button').forEach(b=>b.classList.remove('active'));
+  document.getElementById('panel-'+id).classList.add('active');
+  btn.classList.add('active');
+}
+</script>
+</body>
+</html>
